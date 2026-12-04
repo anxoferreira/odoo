@@ -2,4 +2,5 @@
     <menuitem id="main_viajes_menu" name="Viajes"/>
     <menuitem id="viajes_menu" name="Elementos" parent="main_viajes_menu"/>
     <menuitem id="vehiculo_menu" name="Vehículos" parent="viajes_menu" action="vehiculo_list_action"/>
+    <menuitem id="viaje_menu" name="Viajes" parent="viajes_menu" action="viaje_list_action"/>
 </odoo>
